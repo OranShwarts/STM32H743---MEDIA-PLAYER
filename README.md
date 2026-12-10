@@ -7,9 +7,18 @@ Pictures slide:
 https://github.com/user-attachments/assets/03982bb2-e00c-4bb2-b010-a9d8985de025
 
 AVI player:
+
 Video clip belongs to: "Disterbed - Hey You"
 
 https://github.com/user-attachments/assets/24b06495-0ea5-490d-bdba-7a64c9b7fdea
+
+Touch pointer:
+
+https://github.com/user-attachments/assets/604e4cfb-3756-439b-90a7-f97db81c6d34
+
+
+
+
 
 
 
